@@ -249,6 +249,24 @@
       .ad-banner .ad-copy b{ display:block; font-size:15px; }
       .ad-banner .ad-copy span{ font-size:13px; color:var(--ink2); }
 
+      /* Sponsored Smartlink row */
+      .sponsored-row{
+        margin-top:12px; border:1px dashed var(--line2); border-radius:14px; padding:14px 16px;
+        display:flex; align-items:center; gap:14px; background:var(--panel); flex-wrap:wrap;
+      }
+      .sponsored-row .ad-label{ font-size:10px; font-weight:800; letter-spacing:.16em; color:var(--ink3); text-transform:uppercase; border:1px solid var(--line); padding:3px 7px; border-radius:5px; flex:none; }
+      .sponsored-row .sponsored-note{ flex:1; min-width:200px; font-size:13px; color:var(--ink2); }
+
+      /* Adsterra 160x600 sidebar rail — wide screens only */
+      .ad-rail{ display:none; }
+      @media (min-width:1420px){
+        .ad-rail{
+          display:block; position:fixed; right:14px; top:50%; transform:translateY(-50%);
+          width:160px; z-index:30; text-align:center;
+        }
+        .ad-rail .ad-label{ display:inline-block; font-size:10px; font-weight:800; letter-spacing:.16em; color:var(--ink3); text-transform:uppercase; border:1px solid var(--line); padding:3px 7px; border-radius:5px; margin-bottom:6px; background:var(--panel); }
+      }
+
       /* Modal */
       .overlay{ position:fixed; inset:0; background:rgba(5,5,8,.66); z-index:80; display:none; align-items:center; justify-content:center; padding:16px; }
       .overlay.open{ display:flex; }
@@ -435,6 +453,13 @@
           <div class="ad-copy"><b id="bannerTitle">Forge Starter Kit — free</b><span id="bannerText">Five working business tools from MC Design &amp; Freelancing. Grab the free kit on Gumroad.</span></div>
           <a class="btn btn-sm" href="https://jaybaby8.gumroad.com/l/tigece" target="_blank" rel="noopener" style="text-decoration:none">Get it free</a>
         </div>
+
+        <!-- Adsterra Smartlink (Placement 32565824) — approved 2026-11-29, added 2026-12-02 -->
+        <div class="sponsored-row">
+          <span class="ad-label">Sponsored</span>
+          <span class="sponsored-note">Sponsored link — opens in a new tab.</span>
+          <a class="btn btn-gold" href="https://araplhn.org/4/cea44b1f4311350509044a8590707c8b" target="_blank" rel="noopener sponsored" style="text-decoration:none">More Free Games</a>
+        </div>
       </section>
 
       <!-- ============ TRIVIA ============ -->
@@ -614,6 +639,21 @@
 
     <!-- Adsterra Native Banner container (Placement 32565825) -->
     <div id="container-f0366bf12208ef82fd67e6a6e46543e2"></div>
+
+    <!-- Adsterra Banner 160x600 (Placement 32565934) — approved 2026-11-29, added 2026-12-02 -->
+    <div class="ad-rail" id="adRail" aria-label="Advertisement">
+      <span class="ad-label">Ad</span>
+      <script type="text/javascript">
+        atOptions = {
+          'key' : '1137749e6163decbc2935fe58d2766f7',
+          'format' : 'iframe',
+          'height' : 600,
+          'width' : 160,
+          'params' : {}
+        };
+      </script>
+      <script type="text/javascript" src="https://www.highperformanceformat.com/1137749e6163decbc2935fe58d2766f7/invoke.js"></script>
+    </div>
 
     <!-- Rewarded ad modal -->
     <div class="overlay" id="adOverlay" role="dialog" aria-modal="true" aria-label="Rewarded ad">
